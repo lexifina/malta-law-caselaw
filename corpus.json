@@ -1,0 +1,11 @@
+{
+  "path": "malta/national/caselaw",
+  "name": "Malta: case law",
+  "language": "mt",
+  "kind": "judgments",
+  "history": "in-force",
+  "in_force_trailer": "In-force",
+  "corpus": "mt/national/caselaw",
+  "coverage": "878 judgments of the Courts of Malta, one file and one commit each, dated the decision day",
+  "record_note": "Court decisions, not laws. Published by Lexifina for free, non-commercial public access, with the source named. The terms the decisions are reused under are in LICENSE."
+}
