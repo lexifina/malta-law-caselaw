@@ -1,0 +1,47 @@
+---
+court: "Qorti tal-Magistrati (Malta)"
+date: 2001-10-29
+number: "c0004123"
+url: "https://ecourts.gov.mt/onlineservices/Judgements/Details?JudgementId=0&CaseJudgementId=4123"
+source: "Courts of Malta, online judgments (ecourts.gov.mt), PDF export copy held by the Internet Archive"
+source_copy: "https://web.archive.org/web/20220816183550/https://ecourts.gov.mt/onlineservices/Judgements/PrintPdf?JudgementId=0&CaseJudgementId=4123"
+date_basis: "caption (sitting date)"
+---
+
+# Qorti tal-Magistrati (Malta), 2001-10-29
+
+Fil-Qorti tal-Magistrati (Malta)
+bhala Qorti ta’ Gudikatura Kriminali
+
+Magistrat Dr.Noel Cuschieri LLD  Mag.Jur. (Euro. Law)
+
+Drogi
+
+Pulizija
+Spettur Sandro Gatt
+vs
+Amanda Jane Borg
+
+Illum 29 ta’ Ottubru 2001
+
+Il-Qorti,
+
+Rat – Semghet – Ikkunsidrat:-
+
+Illi l -akkuza dedotta kontra l -imputata hija bazati fuq ir -reati ta’ Pussess
+Illegali tad-droga eroina.
+
+Illi l -imputata ammettiet l -akkuza dedotta kontra taghha, u ghaldaqstant din
+tinstab sodisfacentement provata skond il-ligi.
+
+In propositu ghall -piena il -Qorti rat il -Fedina Penali ta’ l -imputata u thoss li
+ghandha takkordalha l-liberta’ kondizzjonata.
+
+Ghal dawn il -mottivi issib lill -imputata hatja skond l -akkuza ai termini tar -
+regolament 8 GN 202/39 izda tilliberha bil -kondizzjoni li ma taghmilx r eat
+iehor fi zmien tnax-il xahar skond l-artikolu 9 kapitolu 152.
+
+Il-Qorti spjegat lill-imputata is-sinifikat u l-import ta’ l-imsemmi provvidiment
+
+Dr.Noel Cuschieri
+Magistrat
