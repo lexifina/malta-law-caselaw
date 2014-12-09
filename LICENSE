@@ -1,0 +1,5 @@
+Lexifina's arrangement of this repository (its layout, file headers, commit records, indexes and tools) is dedicated to the public domain under CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/
+
+The judgments are official texts of the Courts of Malta, published by the Courts for public consultation free of charge on their online judgments service (https://ecourts.gov.mt/onlineservices/Judgements). Each file and commit names the portal record (`url`, `Source:`) and the Internet Archive capture the text was read from (`source_copy`, `Source-copy:`). The portal's own terms of use (https://ecourts.gov.mt/onlineservices/TermsOfUse) could not be read by an automated client; anyone reusing these texts should check them.
+
+Lexifina publishes the judgments unchanged (text layer only), for free, non-commercial public access, with the source named, and leaves out protected matters (see README).
